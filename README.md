@@ -1,10 +1,4 @@
-<p align="center">
-  <a href="https://github.com/liuyifei1234">
-    <img src="./assets/profile-banner.svg" alt="王宗豪 WZH — 把 Agent 做得可评测、可验证、可复现" width="100%" />
-  </a>
-</p>
-
-# 你好，我是王宗豪 (WZH) 👋
+# Hi, I'm 王宗豪 (WZH) 👋
 
 **AI Agent 工程实践者 · 中文 LLM 应用开发 · 全栈探索者**
 
@@ -13,33 +7,15 @@
 
 <p align="center">
   <a href="https://github.com/liuyifei1234"><img src="https://img.shields.io/badge/GitHub-liuyifei1234-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://liuyifei1234.github.io/frontend-showcase-wzh/"><img src="https://img.shields.io/badge/Live%20Showcase-WZH.LAB-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Showcase" /></a>
+  <a href="https://liuyifei1234.github.io/"><img src="https://img.shields.io/badge/Live%20Showcase-liuyifei1234.github.io-0891b2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Showcase" /></a>
+  <a href="https://liuyifei1234.github.io/frontend-showcase-wzh/"><img src="https://img.shields.io/badge/3D%20Frontend%20Lab-Live%20Demo-ff6b2c?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Frontend Lab" /></a>
   <img src="https://img.shields.io/badge/Focus-AI%20Agent%20Engineering-6D28D9?style=for-the-badge" alt="AI Agent Engineering" />
   <img src="https://img.shields.io/badge/Scene-Chinese%20LLM%20Applications-0F766E?style=for-the-badge" alt="Chinese LLM Applications" />
 </p>
 
 ---
 
-### 👋 关于我
-
-我是 **王宗豪 (WZH)**，一名关注 **AI Agent 工程化** 的 AI 全栈开发者。<br/>
-我喜欢把复杂技术拆开、跑通、验证，再重新组合成别人也能复用的东西。我的实践主要围绕一个朴素的问题：
-
-**“它说成功了，怎么证明？”**
-
-于是有了这些方向的探索：
-
-- 🎯 **可评测**：用程序化基准、有状态任务和可复现榜单，看清 Agent 的能力边界。
-- 🧹 **可治理**：让中文脏数据在进入模型前被规范化、去重、审计，并且能够回滚。
-- 🛡️ **可验证**：对“假绿”说不，用变异测试、只读门禁和证据门禁检查每一次“已完成”。
-- 🎨 **可体验**：把工程能力做成能直接打开、能交互、能看懂的 3D 前端展台。
-
-> 🚀 **推荐先逛**：**[WZH.LAB · 三栈前端交互展台](https://liuyifei1234.github.io/frontend-showcase-wzh/)**<br/>
-> 在线体验 3D 架构星环、四套可实时切换的设计令牌皮肤，以及三套前端工程的实机界面。
-
----
-
-### 📊 核心项目速览
+### 📊 核心工程与可复现证据总览（Clone 即跑 · 证据可查）
 
 | 工程方向 | 代表仓库 | 它解决什么问题 | 关键实践 |
 | :--- | :--- | :--- | :--- |
@@ -58,7 +34,7 @@
 
 ---
 
-### 🧭 工程版图
+### 🏗️ 全栈 AI 工程生态全景
 
 > 下图是按能力分层整理的**关注点地图**，不是部署拓扑；虚线表示主题之间的关联。
 
@@ -99,7 +75,7 @@ flowchart LR
 
 ---
 
-### 🧩 四条工程主线
+### 🧩 四条工程主线（实战矩阵）
 
 <table>
   <tr>
@@ -150,7 +126,7 @@ flowchart LR
 
 ---
 
-### 🎬 三栈前端实机预览
+### 🎬 实机 3D 交互与工程渲染预览（点击直达在线展台）
 
 > 点击任意图片，进入 **[WZH.LAB 在线交互展台](https://liuyifei1234.github.io/frontend-showcase-wzh/)**。展台为纯静态前端，演示数据使用确定性 Mock。
 
@@ -203,7 +179,7 @@ flowchart LR
 
 ---
 
-### 🧱 我的工程信条
+### ⚡ 四条工程铁律
 
 | ① 可复现 | ② 可证伪 | ③ 可审计 | ④ 可回滚 |
 | :--- | :--- | :--- | :--- |
