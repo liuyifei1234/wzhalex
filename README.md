@@ -52,6 +52,8 @@
 | ⚙️ **Agent 执行内核** | **[bandi-core-wzh](https://github.com/liuyifei1234/bandi-core-wzh)** | 从派单到交付，怎样让 AI 员工的行为有证据、能恢复、可验收？ | `dispatch ⇄ run` 翻译层、交付门禁、两级验收、治理与飞书触达；当前为开发阶段 |
 | 📐 **可靠性语义契约** | **[agent-run-semantics-contract-wzh](https://github.com/liuyifei1234/agent-run-semantics-contract-wzh)** | 外部写操作结果未知时，重试怎样避免重复副作用？ | 9 态运行语义、`outcome_unknown` 禁边重入、幂等作用域、预算预留/结算、JCS 哈希审计链 |
 
+> 👉 **推荐 60 秒速览**：打开在线交互作品集 **[WZH.LAB 个人主页](https://liuyifei1234.github.io/)** 或 **[3D 多栈前端交互展台](https://liuyifei1234.github.io/frontend-showcase-wzh/)**，直接体验 3D 架构星环、A/B 实验回放、门禁沙盒与三模型统一评测榜单。
+
 **更多仓库**：[dsh-code-atlas-wzh](https://github.com/liuyifei1234/dsh-code-atlas-wzh) 代码地图 · [dsh-toolbox-wzh](https://github.com/liuyifei1234/dsh-toolbox-wzh) 10 个确定性工具 · [dsh-plugin-marketplace-wzh](https://github.com/liuyifei1234/dsh-plugin-marketplace-wzh) 插件市场 · [stock-tool-wzh](https://github.com/liuyifei1234/stock-tool-wzh) A 股监控 / 选股研究 · [AIGC-workflow-wzh](https://github.com/liuyifei1234/AIGC-workflow-wzh) AI 短视频工作流 POC · [awesome-claude-skills-wzh](https://github.com/liuyifei1234/awesome-claude-skills-wzh) / [awesome-agent-skills-wzh](https://github.com/liuyifei1234/awesome-agent-skills-wzh) 技能索引
 
 ---
